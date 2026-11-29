@@ -1,0 +1,145 @@
+month,category,retail_sales_index,year_on_year_pct
+2023-01-01,"Cosmetics, Toiletries & Medical Goods",98.212,
+2023-02-01,"Cosmetics, Toiletries & Medical Goods",82.549,
+2023-03-01,"Cosmetics, Toiletries & Medical Goods",100.184,
+2023-04-01,"Cosmetics, Toiletries & Medical Goods",95.626,
+2023-05-01,"Cosmetics, Toiletries & Medical Goods",97.563,
+2023-06-01,"Cosmetics, Toiletries & Medical Goods",96.914,
+2023-07-01,"Cosmetics, Toiletries & Medical Goods",97.687,
+2023-08-01,"Cosmetics, Toiletries & Medical Goods",97.057,
+2023-09-01,"Cosmetics, Toiletries & Medical Goods",98.630,
+2023-10-01,"Cosmetics, Toiletries & Medical Goods",95.422,
+2023-11-01,"Cosmetics, Toiletries & Medical Goods",103.481,
+2023-12-01,"Cosmetics, Toiletries & Medical Goods",118.259,
+2024-01-01,"Cosmetics, Toiletries & Medical Goods",98.649,0.445
+2024-02-01,"Cosmetics, Toiletries & Medical Goods",91.058,10.308
+2024-03-01,"Cosmetics, Toiletries & Medical Goods",102.527,2.339
+2024-04-01,"Cosmetics, Toiletries & Medical Goods",91.131,-4.701
+2024-05-01,"Cosmetics, Toiletries & Medical Goods",100.589,3.102
+2024-06-01,"Cosmetics, Toiletries & Medical Goods",98.039,1.161
+2024-07-01,"Cosmetics, Toiletries & Medical Goods",96.563,-1.151
+2024-08-01,"Cosmetics, Toiletries & Medical Goods",99.659,2.681
+2024-09-01,"Cosmetics, Toiletries & Medical Goods",101.439,2.848
+2024-10-01,"Cosmetics, Toiletries & Medical Goods",99.020,3.771
+2024-11-01,"Cosmetics, Toiletries & Medical Goods",105.793,2.234
+2024-12-01,"Cosmetics, Toiletries & Medical Goods",119.923,1.407
+2025-01-01,"Cosmetics, Toiletries & Medical Goods",108.923,10.415
+2025-02-01,"Cosmetics, Toiletries & Medical Goods",94.074,3.312
+2025-03-01,"Cosmetics, Toiletries & Medical Goods",106.650,4.021
+2025-04-01,"Cosmetics, Toiletries & Medical Goods",93.882,3.019
+2025-05-01,"Cosmetics, Toiletries & Medical Goods",103.328,2.723
+2025-06-01,"Cosmetics, Toiletries & Medical Goods",102.311,4.357
+2025-07-01,"Cosmetics, Toiletries & Medical Goods",102.368,6.012
+2025-08-01,"Cosmetics, Toiletries & Medical Goods",107.514,7.882
+2025-09-01,"Cosmetics, Toiletries & Medical Goods",103.411,1.944
+2025-10-01,"Cosmetics, Toiletries & Medical Goods",106.912,7.970
+2025-11-01,"Cosmetics, Toiletries & Medical Goods",118.533,12.042
+2025-12-01,"Cosmetics, Toiletries & Medical Goods",120.190,0.223
+2023-01-01,Total (Excluding Motor Vehicles),119.641,
+2023-02-01,Total (Excluding Motor Vehicles),97.515,
+2023-03-01,Total (Excluding Motor Vehicles),108.721,
+2023-04-01,Total (Excluding Motor Vehicles),107.811,
+2023-05-01,Total (Excluding Motor Vehicles),111.402,
+2023-06-01,Total (Excluding Motor Vehicles),106.335,
+2023-07-01,Total (Excluding Motor Vehicles),109.273,
+2023-08-01,Total (Excluding Motor Vehicles),111.109,
+2023-09-01,Total (Excluding Motor Vehicles),107.804,
+2023-10-01,Total (Excluding Motor Vehicles),111.163,
+2023-11-01,Total (Excluding Motor Vehicles),114.665,
+2023-12-01,Total (Excluding Motor Vehicles),131.126,
+2024-01-01,Total (Excluding Motor Vehicles),117.160,-2.074
+2024-02-01,Total (Excluding Motor Vehicles),106.632,9.349
+2024-03-01,Total (Excluding Motor Vehicles),111.106,2.194
+2024-04-01,Total (Excluding Motor Vehicles),103.175,-4.300
+2024-05-01,Total (Excluding Motor Vehicles),111.689,0.258
+2024-06-01,Total (Excluding Motor Vehicles),103.235,-2.915
+2024-07-01,Total (Excluding Motor Vehicles),106.763,-2.297
+2024-08-01,Total (Excluding Motor Vehicles),109.729,-1.242
+2024-09-01,Total (Excluding Motor Vehicles),106.433,-1.272
+2024-10-01,Total (Excluding Motor Vehicles),112.502,1.205
+2024-11-01,Total (Excluding Motor Vehicles),113.865,-0.698
+2024-12-01,Total (Excluding Motor Vehicles),126.420,-3.589
+2025-01-01,Total (Excluding Motor Vehicles),123.267,5.213
+2025-02-01,Total (Excluding Motor Vehicles),99.710,-6.491
+2025-03-01,Total (Excluding Motor Vehicles),112.485,1.241
+2025-04-01,Total (Excluding Motor Vehicles),103.780,0.586
+2025-05-01,Total (Excluding Motor Vehicles),111.427,-0.235
+2025-06-01,Total (Excluding Motor Vehicles),103.662,0.414
+2025-07-01,Total (Excluding Motor Vehicles),110.826,3.806
+2025-08-01,Total (Excluding Motor Vehicles),115.165,4.954
+2025-09-01,Total (Excluding Motor Vehicles),108.274,1.730
+2025-10-01,Total (Excluding Motor Vehicles),116.867,3.880
+2025-11-01,Total (Excluding Motor Vehicles),120.366,5.709
+2025-12-01,Total (Excluding Motor Vehicles),128.545,1.681
+2023-01-01,Watches & Jewellery,117.417,
+2023-02-01,Watches & Jewellery,110.549,
+2023-03-01,Watches & Jewellery,114.470,
+2023-04-01,Watches & Jewellery,122.474,
+2023-05-01,Watches & Jewellery,135.409,
+2023-06-01,Watches & Jewellery,124.552,
+2023-07-01,Watches & Jewellery,124.387,
+2023-08-01,Watches & Jewellery,131.448,
+2023-09-01,Watches & Jewellery,117.117,
+2023-10-01,Watches & Jewellery,134.623,
+2023-11-01,Watches & Jewellery,136.208,
+2023-12-01,Watches & Jewellery,176.954,
+2024-01-01,Watches & Jewellery,123.961,5.573
+2024-02-01,Watches & Jewellery,129.876,17.483
+2024-03-01,Watches & Jewellery,132.286,15.564
+2024-04-01,Watches & Jewellery,121.564,-0.743
+2024-05-01,Watches & Jewellery,145.419,7.392
+2024-06-01,Watches & Jewellery,122.481,-1.663
+2024-07-01,Watches & Jewellery,125.214,0.665
+2024-08-01,Watches & Jewellery,134.776,2.532
+2024-09-01,Watches & Jewellery,116.227,-0.760
+2024-10-01,Watches & Jewellery,142.669,5.977
+2024-11-01,Watches & Jewellery,139.785,2.626
+2024-12-01,Watches & Jewellery,165.147,-6.672
+2025-01-01,Watches & Jewellery,144.173,16.305
+2025-02-01,Watches & Jewellery,133.485,2.779
+2025-03-01,Watches & Jewellery,150.018,13.404
+2025-04-01,Watches & Jewellery,137.242,12.897
+2025-05-01,Watches & Jewellery,143.199,-1.527
+2025-06-01,Watches & Jewellery,129.608,5.819
+2025-07-01,Watches & Jewellery,139.127,11.111
+2025-08-01,Watches & Jewellery,153.799,14.115
+2025-09-01,Watches & Jewellery,135.467,16.554
+2025-10-01,Watches & Jewellery,179.309,25.682
+2025-11-01,Watches & Jewellery,155.043,10.915
+2025-12-01,Watches & Jewellery,176.889,7.110
+2023-01-01,Wearing Apparel & Footwear,152.496,
+2023-02-01,Wearing Apparel & Footwear,112.974,
+2023-03-01,Wearing Apparel & Footwear,123.060,
+2023-04-01,Wearing Apparel & Footwear,130.753,
+2023-05-01,Wearing Apparel & Footwear,129.596,
+2023-06-01,Wearing Apparel & Footwear,125.702,
+2023-07-01,Wearing Apparel & Footwear,130.930,
+2023-08-01,Wearing Apparel & Footwear,124.831,
+2023-09-01,Wearing Apparel & Footwear,117.476,
+2023-10-01,Wearing Apparel & Footwear,119.276,
+2023-11-01,Wearing Apparel & Footwear,131.228,
+2023-12-01,Wearing Apparel & Footwear,152.074,
+2024-01-01,Wearing Apparel & Footwear,135.292,-11.282
+2024-02-01,Wearing Apparel & Footwear,128.124,13.410
+2024-03-01,Wearing Apparel & Footwear,124.838,1.445
+2024-04-01,Wearing Apparel & Footwear,110.697,-15.339
+2024-05-01,Wearing Apparel & Footwear,121.246,-6.443
+2024-06-01,Wearing Apparel & Footwear,113.861,-9.420
+2024-07-01,Wearing Apparel & Footwear,117.962,-9.905
+2024-08-01,Wearing Apparel & Footwear,117.165,-6.141
+2024-09-01,Wearing Apparel & Footwear,107.487,-8.503
+2024-10-01,Wearing Apparel & Footwear,117.524,-1.469
+2024-11-01,Wearing Apparel & Footwear,126.404,-3.676
+2024-12-01,Wearing Apparel & Footwear,141.809,-6.750
+2025-01-01,Wearing Apparel & Footwear,147.359,8.919
+2025-02-01,Wearing Apparel & Footwear,104.310,-18.587
+2025-03-01,Wearing Apparel & Footwear,114.225,-8.501
+2025-04-01,Wearing Apparel & Footwear,99.331,-10.268
+2025-05-01,Wearing Apparel & Footwear,114.721,-5.382
+2025-06-01,Wearing Apparel & Footwear,111.269,-2.276
+2025-07-01,Wearing Apparel & Footwear,113.085,-4.134
+2025-08-01,Wearing Apparel & Footwear,116.471,-0.592
+2025-09-01,Wearing Apparel & Footwear,103.166,-4.020
+2025-10-01,Wearing Apparel & Footwear,115.234,-1.949
+2025-11-01,Wearing Apparel & Footwear,134.395,6.322
+2025-12-01,Wearing Apparel & Footwear,139.250,-1.805
