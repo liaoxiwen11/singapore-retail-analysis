@@ -1,6 +1,6 @@
 @font-face{font-family:M;src:url(manrope-latin-wght-normal.woff2);font-weight:300 800;font-display:swap}
 *{box-sizing:border-box}
-:root{--ink:#102451;--wine:#154ad7;--gold:#2351ac;--paper:#ffffff;--line:#c9d9f0;--g:clamp(24px,7vw,165px);scroll-padding-top:74px}
+:root{--ink:#142b49;--wine:#305982;--gold:#416281;--paper:#ffffff;--line:#c9d9f0;--g:clamp(24px,7vw,165px);scroll-padding-top:74px}
 body{margin:0;font:470 clamp(15px,1.12vw,19px)/1.6 M,Arial,sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
 nav,footer,.links,.split,.cap,.toolbar,.calendarHead,.legend,.resources a,.scrub,.switch,.tabs,.metric{display:flex;align-items:center;justify-content:space-between;gap:20px}
 a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
@@ -39,7 +39,7 @@ section{padding:5.5vw var(--g);border-top:1px solid var(--line)}
 .highlights b,h3,.resources a{font-size:clamp(28px,2.4vw,46px);font-weight:600;letter-spacing:-.035em}
 .highlights u{margin-top:auto;color:var(--wine);font-size:14px;font-weight:650}
 .note{color:#445c7c;max-width:100ch;margin:24px 0 0}
-#explore,#files{background:#eff6ff}
+#explore,#files{background:#eef4f8}
 .tabs{justify-content:start;gap:3vw;border-bottom:1px solid var(--line)}
 .tabs button{font:600 clamp(22px,2.18vw,44px)/1 M;letter-spacing:-.035em;padding-bottom:16px;border-bottom:3px solid transparent}
 .tabs button[aria-pressed=true]{border-color:var(--wine);color:var(--wine)}
@@ -51,7 +51,7 @@ label,select{font-weight:650}
 select{padding:9px 4px;border-bottom:1px solid;margin-left:8px;border-radius:0}
 #categoryName{font-size:14px;font-weight:650;margin-bottom:12px}
 .dashboard{grid-template-columns:30% 70%;gap:0;background:#ffffff}
-aside{background:#0c368f;color:white;padding:2.4vw}
+aside{background:#173654;color:white;padding:2.4vw}
 aside small{color:#bcdfff}
 .metric{padding:15px 0;border-bottom:1px solid #ffffff42;gap:8px;font-size:14px}
 .metric b{font:500 clamp(29px,2.7vw,55px)/1 M;color:#ffffff;letter-spacing:-.045em;white-space:nowrap;font-variant-numeric:lining-nums}
@@ -59,7 +59,7 @@ aside p{font-size:clamp(14px,1.04vw,18px);margin-bottom:0;color:#e9f4ff}
 .plot{padding:2.4vw;min-width:0}
 .legend{justify-content:start;flex-wrap:wrap;gap:8px 20px}
 .legend span:before{content:'';display:inline-block;width:20px;border-bottom:3px solid var(--wine);margin-right:7px;vertical-align:middle}
-.legend span+span:before{border-color:#b13577;border-bottom-style:dashed}
+.legend span+span:before{border-color:#a54d69;border-bottom-style:dashed}
 svg{width:100%;display:block;margin:8px 0;touch-action:pan-y}
 .scrub{flex-wrap:wrap;gap:8px}
 input{width:100%;margin:6px 0;accent-color:var(--wine);cursor:pointer}
@@ -72,14 +72,14 @@ details p{max-width:90ch}
 table{width:100%;border-collapse:collapse;text-align:right}
 td,th{padding:10px 4px;border-bottom:1px solid var(--line)}
 td:first-child,th:first-child{text-align:left}
-#consistency{background:#102e78;color:#ffffff}
+#consistency{background:#142b49;color:#ffffff}
 #consistency :is(.cap,em,small,.cap span,.note){color:#a8dbff}
 #consistency :is(details,th,td,.calendarHead,.test){border-color:#ffffff40}
 .calendarHead,.test{border-top:1px solid;padding-top:24px}
 .cal{display:grid;grid-template-columns:minmax(144px,18%) repeat(24,1fr) 60px;align-items:center;margin:8px 0;font-size:14px}
 .cal button{height:34px;display:grid;place-items:center}
 .cal button:before{content:'';width:clamp(11px,1.15vw,20px);aspect-ratio:1;border-radius:50%;border:1px solid #b9e5ff}
-.cal button.win:before{background:#9cdcff}
+.cal button.win:before{background:#c3dbee}
 .cal button[aria-pressed=true]:before{outline:1px solid white;outline-offset:4px}
 .cal b{text-align:right}
 .cal i{grid-column:span 12;font-style:normal;border-bottom:1px solid #ffffff40;margin:0 6px}
@@ -161,7 +161,7 @@ footer a{white-space:nowrap}
 @media(max-width:370px){.metric{font-size:11px} #annual th,#annual td{font-size:11px}}
 
 .signature{font-size:20px;font-weight:800;display:flex;gap:.22em;align-items:center}
-.signature:before{content:'';width:21px;height:21px;background:linear-gradient(90deg,#184cde 23%,transparent 23% 38%,#184cde 38% 62%,transparent 62% 77%,#184cde 77%);clip-path:polygon(0 55%,38% 55%,38% 28%,77% 28%,77% 0,100% 0,100% 100%,0 100%);margin-right:5px}
+.signature:before{content:'';width:21px;height:21px;background:linear-gradient(90deg,#305982 23%,transparent 23% 38%,#305982 38% 62%,transparent 62% 77%,#305982 77%);clip-path:polygon(0 55%,38% 55%,38% 28%,77% 28%,77% 0,100% 0,100% 100%,0 100%);margin-right:5px}
 em,.signature i{font-style:normal}
 header{display:block;background:url(bay.svg) right bottom/auto 100% no-repeat,linear-gradient(#dcefff,#f4faff 83%,#bbddff 83%,#e1f2ff)}
 .intro{padding:5.7vw var(--g) 8vw}
@@ -169,11 +169,11 @@ h1{font:720 6.25vw/.99 M;letter-spacing:-.079em;margin:2vw 0 1vw}
 h1 em{display:inline}
 .intro p{max-width:36vw;font-size:clamp(15px,1.18vw,21px)}
 .primary{border-radius:30px}
-.byline{background:#103baf;color:white;padding:17px var(--g);font-size:13px;display:flex;justify-content:space-between}
+.byline{background:#142b49;color:white;padding:17px var(--g);font-size:13px;display:flex;justify-content:space-between}
 h2{font-size:clamp(36px,4vw,75px);line-height:1.08;font-weight:650}
 h3,.highlights b,.resources a{line-height:1.18;font-size:clamp(21px,1.85vw,36px)}
 .highlights{gap:1.5vw}
-.highlights a{border:0;background:#eff6ff;padding:2vw;border-radius:14px;transition:background .2s}
+.highlights a{border:0;background:#eef4f8;padding:2vw;border-radius:14px;transition:background .2s}
 .highlights a:hover{background:#dfeeff}
 .highlights strong{font-size:5vw;letter-spacing:-.07em;font-weight:650}
 .highlights small{min-height:3.3em}
@@ -197,3 +197,37 @@ h1{font-size:10.35vw;margin:20px 0 10px}
 .tabs button{font-size:14px}
 }
 h1{letter-spacing:-.065em;word-spacing:.07em}@media(max-width:740px){.intro{padding-bottom:65vw}}
+header{background:linear-gradient(90deg,#081d36f5,#122d49bf 36%,#142b4933 80%),url(marina.jpg) center 51%/cover;color:white}
+.intro{padding-block:4.5vw}
+.intro .cap,header em{color:#d1e7fc}
+h1{font-size:6vw;line-height:1.02;letter-spacing:-.051em;font-weight:530}
+.intro .primary{background:#eff6fc;color:var(--ink)}
+.intro .primary:hover{background:white}
+.byline{color:#dce8f2}
+h2{font-weight:530;letter-spacing:-.045em}
+.primary,.dashboard,.highlights a,.switch{border-radius:3px}
+.highlights a:nth-child(2){background:#f8eff2}
+.highlights a:nth-child(2) strong{color:#9d4966}
+#position,#bi{background:#fafbfd}
+.arena,.board{display:grid;grid-template-columns:1.35fr 1fr;gap:5vw;align-items:center}
+#pick button{padding:14px 0;width:100%;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;text-align:left;gap:10px}
+#pick button[aria-pressed=true]{font-weight:800;border-color:currentColor}
+#pick span{font-size:13px;white-space:nowrap}
+#scatter svg{max-height:440px}
+#scatter g{cursor:pointer}
+#scatter g:focus circle,#scatter g:hover circle{stroke:#162c44;stroke-width:2}
+#take{min-height:5em}
+.board{grid-template-columns:29% 71%;gap:0;align-items:stretch;background:white;box-shadow:0 12px 40px #142b4910;border:1px solid #dae4ec}
+.filters,.charts{padding:2.4vw;min-width:0}
+.filters{background:#142b49;color:white}
+.filters .cap{color:#c3dbee}
+.filters label,.charts label,.filters a,.downloads{display:block;font-size:14px;margin-top:22px}
+.filters select{width:100%;margin:4px 0;display:block;font-size:14px;color:white;background:#213e5e;padding:12px 5px}
+#pages{margin:24px 0}
+#pages button{display:block;width:100%;text-align:left;padding:12px;font-size:15px}
+#pages button[aria-pressed=true]{background:#dce8f2;color:#142b49;font-weight:700}
+#plots h3{font:650 14px M;margin-top:20px;letter-spacing:0}
+#values{font-size:14px}
+#dax pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf3f8;padding:15px;font:14px/1.7 monospace}
+@media(max-width:940px){.arena,.board{grid-template-columns:100%}.filters,.charts{padding:20px}#pick span{font-size:12px}#take{min-height:0}.intro{padding-block:55px}}
+@media(max-width:740px){header{background:linear-gradient(180deg,#0c2543f5,#0c2543ba 58%,#0c254326),url(marina.jpg) 62% center/cover}.intro{padding:42px var(--g) 110px}.intro p{max-width:36ch}h1{font-size:12.8vw}.byline{font-size:10px}.links{gap:12px}#pick button{font-size:14px;flex-wrap:wrap}.charts{padding:16px 10px}}

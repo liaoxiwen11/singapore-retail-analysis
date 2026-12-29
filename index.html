@@ -2,13 +2,13 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Singapore Retail Intelligence — Xiwen Liao</title>
 <meta name="description" content="Xiwen Liao studies Singapore retail value, volume and category growth with SingStat data, Python and Power BI.">
-<link rel="preload" href="bay.svg" as="image"><link rel="stylesheet" href="retail.css?v=bay">
+<link rel="preload" href="marina.jpg" as="image"><link rel="stylesheet" href="retail.css?v=navy">
 </head><body id="top">
-<nav><a href="#top" class="signature">Xiwen <i>Liao</i></a><div><a href="#findings">Findings</a><a href="#explore">Explorer</a><a href="#method">Method</a><a href="#files">Power BI ↗</a></div></nav>
+<nav><a href="#top" class="signature">Xiwen <i>Liao</i></a><div><a href="#findings">Findings</a><a href="#explore">Explorer</a><a href="#method">Method</a><a href="#bi">Power BI ↓</a></div></nav>
 <header><div class="intro"><div class="cap">Market analysis &nbsp; / &nbsp; 2019 – Oct 2026</div>
-<h1>Singapore<br>Retail <em>Intelligence</em></h1>
+<h1>Singapore<br>Retail<br><em>Intelligence</em></h1>
 <p>In 2025, watches and jewellery led sales growth across three categories. Cosmetics, toiletries and medical goods led on volume.</p>
-<div class="links"><a class="primary" href="#explore">Explore the data ↓</a><a href="#files">Power BI &amp; data ↗</a></div></div></header>
+<div class="links"><a class="primary" href="#explore">Explore the data ↓</a><a href="#bi">Power BI preview ↓</a></div></div></header>
 <div class="byline">Xiwen Liao &nbsp; / &nbsp; Analysis lead, four-person study <span>Independent extension through October 2026</span></div>
 <main>
 <section id="findings"><div id="question" class="cap">01 &nbsp; / &nbsp; Executive findings <span>2025 vs 2024</span></div>
@@ -19,6 +19,11 @@
 <a href="#explore" data-cat="1"><small>Cosmetics, toiletries &amp; medical goods</small><strong>+6.47%</strong><b>Stronger volume</b><p>Value rose 5.29%. Separate beauty from medical goods before drawing brand conclusions.</p><u>Compare growth ↗</u></a>
 <a href="#explore" data-cat="2"><small>Apparel &amp; footwear</small><strong>−3.39%</strong><b>A second year of decline</b><p>Volume declined 2.02%. Check full-price sell-through and markdowns by collection.</p><u>Inspect the trend ↗</u></a></div>
 <p class="note">Singapore Department of Statistics · 2025-base indices. These broad categories include mass-market retail. They cannot isolate luxury sales or individual brands.</p></section>
+<section id="position"><div class="cap">Category attractiveness <span>Matched months · Year on year</span></div>
+<div class="split"><h2>Which categories<br><em>beat the market?</em></h2><p>Read right for higher volume and up for higher sales value. The dotted lines mark retail growth excluding motor vehicles, parts and accessories. Select a category to see how often it beat that benchmark.</p></div>
+<div class="arena"><div><label>Comparison year <select id="mapYear"></select></label><div id="scatter"></div></div>
+<div><div id="pick"></div><p id="take" aria-live="polite"></p><a id="inspect" href="#explore">Inspect monthly trends ↓</a></div></div>
+<p class="note">Each point compares average indices with the same months a year earlier. The 2026 comparison covers January–October. Frequency measures consistency of outperformance, not profitability.</p></section>
 <section id="explore"><div class="cap">02 &nbsp; / &nbsp; Category explorer <span>SingStat &nbsp; · &nbsp; 2019 – Oct 2026</span></div>
 <div class="split"><h2>Value <em>&amp; volume.</em></h2><p>Compare current-price sales with chained volume, which removes the price effect. The benchmark excludes motor vehicles, parts and accessories.</p></div>
 <div id="tabs" class="tabs" role="group" aria-label="Category"></div>
@@ -42,6 +47,13 @@
 <section id="strategy"><div class="cap">04 &nbsp; / &nbsp; Commercial recommendations</div>
 <div class="split"><h2>Inside the <em>store.</em></h2><p>These are questions I would take to a merchandising team. Each needs internal transaction data before a buying decision.</p></div>
 <div id="decisions"></div></section>
+<section id="bi"><div class="cap">Power BI &nbsp; / &nbsp; Interactive web preview <span>376 rows · 4 DAX measures</span></div>
+<div class="split"><h2>Inside the <em>model.</em></h2><p>Explore both pages of the Power BI project here. This browser preview reads a snapshot extracted from the project and calculates the measures in JavaScript. It does not run Microsoft’s Power BI engine.</p></div>
+<div class="board"><div class="filters"><div class="cap">Singapore &nbsp; / &nbsp; Retail</div><div id="pages"></div><label>Period<select id="byear"></select></label><label>Category<select id="bcat"></select></label>
+<a href="retail-power-bi.zip" download>Download Power BI ↓</a></div>
+<div class="charts"><strong id="btitle"></strong><div id="plots"></div><label>Inspect month<input type="range" min="0" step="1" value="9" id="cursor"></label><output id="values" aria-live="polite" for="cursor"></output></div></div>
+<details><summary>View the four DAX measures and model structure</summary><p>One row per month and category. PriorValue and PriorVolume match the same category twelve months earlier. Growth excludes unmatched months and totals across categories are blank. The index measures average the selected months.</p><div id="dax"></div></details>
+<a class="downloads" href="#files">Project files, CSVs and Python ↓</a></section>
 <section id="files"><div class="cap">05 &nbsp; / &nbsp; Work samples <span>Python &nbsp; · &nbsp; Power BI</span></div>
 <div class="split"><div><h2>Explore in <em>Power BI.</em></h2><p>The original team dashboard is available on request. This separate Power BI project uses the extended public series. It includes value and volume trends, category comparisons and the underlying model.</p><a class="primary" href="retail-power-bi.zip" download>Download Power BI project ↓</a>
 <p class="note">Extract the ZIP on Windows. Open Retail.pbip in Power BI Desktop and refresh the local model. The project files passed schema checks. Windows runtime testing is pending. On mobile or Mac, use the <a href="#explore">web explorer</a>.</p></div>
@@ -50,5 +62,5 @@
 <div class="split"><h2>My <em>contribution.</em></h2><p>I led analysis in a four-person project, selected the categories, analysed the indices in Python, built the Power BI dashboard and led the brief. I later extended the study with volume comparisons and sensitivity checks.</p></div>
 <details open><summary>Sources and two separate index bases</summary><p>The <a href="https://data.gov.sg/datasets/d_8bd9b9872c7fcb456b7d2891a350be34/view">original current-price series</a> uses 2017 = 100 and spans January 2023 to December 2025. The explorer uses non-seasonally adjusted SingStat monthly tables <a href="https://tablebuilder.singstat.gov.sg/table/TS/M602121">M602121 · current prices</a> and <a href="https://tablebuilder.singstat.gov.sg/table/TS/M602201">M602201 · chained volume</a>, 2025 = 100, updated 7 December 2026. Each view compares observations within one release. Benchmark labels differ across releases. The October 2025 jewellery growth rate is 25.68% in the original file and 21.05% in the later release. The outlier test uses the original file. The explorer uses the later release. Rebasing alone would not explain a change in growth rates.</p><p>Source: Singapore Department of Statistics. Data made available under the <a href="https://data.gov.sg/open-data-licence">Singapore Open Data Licence</a>. Analysis and interpretations by Xiwen Liao.</p></details>
 <details><summary>Calculations and limitations</summary><p>Monthly growth equals the index divided by the index twelve months earlier, minus one. Period growth compares averages of matched months. Differences between growth rates are percentage points. Calculations use source precision before rounding.</p><p>Chained volume measures price-adjusted activity. It does not count physical units. The value–volume gap alone cannot identify price increases, product mix, tourist spending or customer behaviour. 2019 is the base year for the first annual comparison. No missing months were estimated.</p></details>
-</section></main><footer>Xiwen Liao &nbsp; / &nbsp; Singapore Retail Intelligence <a href="#top">Back to top ↑</a></footer>
-<script src="series.js"></script><script src="retail.js?v=bay"></script></body></html>
+<p class="note">Cover photograph · <a href="https://commons.wikimedia.org/wiki/File:20150512_Blue_hour_MBS.jpg">20150512 Blue hour MBS</a> by Zexsen Xie, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Cropped with a tonal overlay.</p></section></main><footer>Xiwen Liao &nbsp; / &nbsp; Singapore Retail Intelligence <a href="#top">Back to top ↑</a></footer>
+<script src="series.js"></script><script src="retail.js?v=navy"></script><script src="model.js"></script><script src="insights.js"></script></body></html>
