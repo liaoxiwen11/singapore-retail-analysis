@@ -44,11 +44,11 @@ function render(){
  let values=data.flat(),step=[1,2,5,10,20,25,50].find(s=>(Math.max(0,...values)-Math.min(0,...values))/s<=6)||100
  let low=Math.floor(Math.min(0,...values)/step)*step,high=Math.ceil(Math.max(0,...values)/step)*step
  const X=i=>L+i*(R-L)/last,Y=n=>B-(B-T)*(n-low)/(high-low)
- let svg='<svg viewBox="0 0 '+W+' '+H+'" aria-label="Year-on-year percentage changes. Exact values available in the table below." role="img" font-size="12" fill="#624e45">'
- for(let k=low;k<=high;k+=step)svg+='<path stroke="'+(k===0?'#907970':'#e5ddd2')+'" d="M'+L+' '+Y(k)+'H'+R+'"/><text text-anchor="end" x="'+(L-6)+'" y="'+(Y(k)+4)+'">'+k+'%</text>'
+ let svg='<svg viewBox="0 0 '+W+' '+H+'" aria-label="Year-on-year percentage changes. Exact values available in the table below." role="img" font-size="12" fill="#43577a">'
+ for(let k=low;k<=high;k+=step)svg+='<path stroke="'+(k===0?'#7996c5':'#d7e5f7')+'" d="M'+L+' '+Y(k)+'H'+R+'"/><text text-anchor="end" x="'+(L-6)+'" y="'+(Y(k)+4)+'">'+k+'%</text>'
  xlabels.forEach((l,i)=>{if(W>=490||i%2===0)svg+='<text x="'+X(i)+'" y="'+(H-8)+'" text-anchor="middle">'+l+'</text>'})
  data.forEach((row,j)=>{
- const col=['#681d2c','#226861'][j]
+ const col=['#154ad7','#b13577'][j]
  svg+='<path d="M'+row.map((z,i)=>X(i)+' '+Y(z)).join('L')+'" stroke="'+col+'" fill="none" stroke-width="2.6" '+(j?'stroke-dasharray="6 4"':'')+'/>'
  svg+=row.map((z,i)=>'<circle cx="'+X(i)+'" cy="'+Y(z)+'" fill="'+col+'" r="3"/>').join('')
  })
@@ -56,7 +56,7 @@ function render(){
  const bar=$('month');bar.max=last
  function point(i){
  selected=i;bar.value=i
- $('marker').innerHTML='<path stroke="#614131" d="M'+X(i)+' '+T+'V'+B+'"/>'+data.map((d,j)=>'<circle cx="'+X(i)+'" cy="'+Y(d[i])+'" fill="'+(j?'#226861':'#681d2c')+'" r="5.5" stroke="white" stroke-width="2"/>').join('')
+ $('marker').innerHTML='<path stroke="#1c3263" d="M'+X(i)+' '+T+'V'+B+'"/>'+data.map((d,j)=>'<circle cx="'+X(i)+'" cy="'+Y(d[i])+'" fill="'+(j?'#b13577':'#154ad7')+'" r="5.5" stroke="white" stroke-width="2"/>').join('')
  $('readout').textContent=xlabels[i]+(annual?(i===last?' YTD':''):' '+year)+'  ·  '+keys[0]+' '+pct(data[0][i])+'  /  '+keys[1]+' '+pct(data[1][i])
  bar.setAttribute('aria-valuetext',$('readout').textContent)
  }
